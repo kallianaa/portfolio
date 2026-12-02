@@ -20,8 +20,8 @@ O site foi desenvolvido com **HTML, CSS e JavaScript**. A interface se adapta a 
 Clone o repositório.
 
 ```bash
-git clone https://github.com/kallianaa/portifolio.git
-cd portifolio
+git clone https://github.com/kallianaa/portfolio.git
+cd portfolio
 ```
 
 Abra o arquivo `index.html` no navegador. A seção de atividade no GitHub precisa de conexão com a internet para carregar os dados.
