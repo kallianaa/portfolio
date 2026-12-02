@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfólio de Kalliana Glaeser, assistente de qualidade de software (QA) em Lajeado, RS.">
+    <meta name="theme-color" content="#f8f7f2">
+    <title>Kalliana Glaeser | Qualidade de Software (QA)</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🧑‍💻%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="./css/interface.css">
+    <script src="./js/github.js" defer></script>
+
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="header" id="inicio">
+    <div class="wrap topbar">
+        <a class="brand" href="#inicio">Dev.Kalli</a>
+        <nav class="nav" aria-label="Navegação principal">
+            <a href="#sobre">Sobre mim</a>
+            <a href="#tecnologias">Tecnologias</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </div>
+</header>
+
+<main class="wrap" id="conteudo" tabindex="-1">
+    <section class="hero" aria-labelledby="nome">
+        <div>
+            <p class="role">Assistente de Qualidade de Software (QA)</p>
+            <h1 id="nome">Kalliana <span>Glaeser</span></h1>
+            <p class="intro">Formada em Análise e Desenvolvimento de Sistemas pela Unisinos.</p>
+            <div class="actions">
+                <a class="button primary" href="https://www.linkedin.com/in/kalliana-glaeser/" target="_blank" rel="noopener noreferrer">Conectar no LinkedIn</a>
+                <a class="button" href="https://github.com/kallianaa" target="_blank" rel="noopener noreferrer">Ver GitHub</a>
+            </div>
+        </div>
+
+        <figure>
+            <div class="portrait">
+                <span aria-hidden="true">KG</span>
+                <img src="./img/ST208223281.jpg" alt="Foto de Kalliana Glaeser">
+            </div>
+            <figcaption>Lajeado, RS</figcaption>
+        </figure>
+    </section>
+
+    <section class="section" id="sobre" aria-labelledby="titulo-sobre">
+        <h2 id="titulo-sobre">Sobre mim</h2>
+        <div>
+            <p>Pode me chamar de Kalli.
+                <br> Atenção aos detalhes, raciocínio lógico, facilidade para aprender e trabalho em equipe fazem parte do meu perfil profissional.</p>
+            <p>Continuo estudando Java, Python, desenvolvimento web e Git.</p>
+        </div>
+    </section>
+
+    <section class="section" id="tecnologias" aria-labelledby="titulo-tecnologias">
+        <h2 id="titulo-tecnologias">Tecnologias</h2>
+        <ul class="techs" role="list">
+            <li>
+                <img src="./img/html-logo.png" alt="" width="22" height="22" loading="lazy">
+                HTML5
+            </li>
+            <li>
+                <img src="./img/css-logo.png" alt="" width="22" height="22" loading="lazy">
+                CSS3
+            </li>
+            <li>
+                <img src="./img/js-logo.png" alt="" width="22" height="22" loading="lazy">
+                JavaScript
+            </li>
+            <li>
+                <img src="./img/java-logo.png" alt="" width="22" height="22" loading="lazy">
+                Java
+            </li>
+            <li>
+                <img src="./img/git-logo.png" alt="" width="22" height="22" loading="lazy">
+                Git
+            </li>
+            <li>
+                <img src="./img/python-logo.png" alt="" width="22" height="22" loading="lazy">
+                Python
+            </li>
+            <li>
+                <img src="./img/vscode.png" alt="" width="22" height="22" loading="lazy">
+                VSCode
+            </li>
+            <li>
+                <img src="./img/intellij.png" alt="" width="22" height="22" loading="lazy">
+                Intellij
+            </li>
+        </ul>
+    </section>
+
+    <section class="section" id="github" aria-labelledby="titulo-github">
+        <div>
+            <h2 id="titulo-github">Atividade no GitHub</h2>
+            <a class="button" href="https://github.com/kallianaa?tab=repositories"
+               target="_blank" rel="noopener noreferrer">
+                Ver todos os repositórios
+            </a>
+        </div>
+
+        <div>
+            <p id="github-status" role="status"></p>
+            <ul class="github-repos" id="github-repos" role="list"></ul>
+        </div>
+    </section>
+
+    <section class="contact" id="contato" aria-labelledby="titulo-contato">
+        <h2 id="titulo-contato">Vamos conversar?</h2>
+        <div class="actions">
+            <a class="button" href="https://www.linkedin.com/in/kalliana-glaeser/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="button" href="https://github.com/kallianaa" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="button" href="mailto:kalliana.glaeser@gmail.com">Enviar e-mail</a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p class="wrap">&copy; <span id="ano-atual">2026</span> Kalliana Glaeser. Todos os direitos reservados.</p>
+</footer>
+
+<script>
+    for (const image of document.querySelectorAll('.portrait img, .techs img')) {
+        image.addEventListener('error', () => { image.hidden = true; });
+        if (image.complete && image.naturalWidth === 0) image.hidden = true;
+    }
+
+    document.getElementById('ano-atual').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
