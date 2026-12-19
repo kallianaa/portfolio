@@ -342,6 +342,20 @@ figcaption {
     gap: .85rem;
 }
 
+.github-pacman {
+    padding: .75rem;
+    border: 1px solid var(--line);
+    border-radius: .65rem;
+    background: var(--tint);
+    overflow-x: auto;
+}
+
+.github-pacman img {
+    width: 100%;
+    height: auto;
+    margin-inline: auto;
+}
+
 #github-status {
     margin-bottom: .75rem;
     color: var(--muted);
@@ -359,13 +373,35 @@ figcaption {
 .github-repo {
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    gap: .3rem;
+    justify-content: flex-start;
+    gap: .4rem;
+    height: 100%;
     min-height: 5.25rem;
-    padding: .75rem 1rem;
+    padding: .85rem 1rem;
     color: var(--ink);
     text-decoration: none;
     transition: border-color .2s ease;
+}
+
+.github-repo-desc {
+    font-size: .9rem;
+    line-height: 1.45;
+}
+
+.github-repo-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: .4rem .75rem;
+    margin-top: auto;
+    padding-top: .35rem;
+}
+
+.github-repo-lang {
+    color: var(--green);
+    font-size: .85rem;
+    font-weight: 600;
 }
 
 .github-repo:hover,
