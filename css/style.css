@@ -55,6 +55,19 @@ header[id] {
     scroll-margin-top: 1rem;
 }
 
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.pacman-toggle {
+    justify-self: start;
+}
+
 .wrap {
     width: min(68rem, calc(100% - 2rem));
     margin-inline: auto;
@@ -352,6 +365,7 @@ figcaption {
 
 .github-pacman img {
     width: 100%;
+    min-width: 40rem;
     height: auto;
     margin-inline: auto;
 }

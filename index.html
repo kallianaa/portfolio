@@ -10,7 +10,10 @@
     <meta property="og:title" content="Kalliana Glaeser | Qualidade de Software (QA)">
     <meta property="og:description" content="Portfólio de Kalliana Glaeser, assistente de qualidade de software (QA) em Lajeado, RS.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://kallianaa.github.io/portfolio/">
+    <meta property="og:url" content="https://kalliana.vercel.app/">
+    <meta property="og:image" content="https://kalliana.vercel.app/img/ST208223281.jpg">
+    <meta property="og:image:alt" content="Foto de Kalliana Glaeser">
+    <link rel="canonical" href="https://kalliana.vercel.app/">
 
     <title>Kalliana Glaeser | Qualidade de Software (QA)</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🧑‍💻%3C/text%3E%3C/svg%3E">
@@ -29,7 +32,7 @@
         <nav class="nav" aria-label="Navegação principal">
             <a href="#sobre">Sobre mim</a>
             <a href="#tecnologias">Tecnologias</a>
-            <a href="#github">Projetos</a>
+            <a href="#projetos">Projetos</a>
             <a href="#contato">Contato</a>
         </nav>
     </div>
@@ -42,8 +45,8 @@
             <h1 id="nome">Kalliana <span>Glaeser</span></h1>
             <p class="intro">Formada em Análise e Desenvolvimento de Sistemas pela Unisinos, com pós-graduação na área.</p>
             <div class="actions">
-                <a class="button primary" href="https://www.linkedin.com/in/kalliana-glaeser/" target="_blank" rel="noopener noreferrer">Conectar no LinkedIn</a>
-                <a class="button" href="#github">Ver projetos</a>
+                <a class="button primary" href="https://www.linkedin.com/in/kalliana-glaeser/" target="_blank" rel="noopener noreferrer">Conectar no LinkedIn <span class="sr-only">(abre em nova aba)</span></a>
+                <a class="button" href="#projetos">Ver projetos</a>
             </div>
         </div>
 
@@ -61,13 +64,18 @@
         <div>
             <p>Pode me chamar de Kalli. Trabalho como Assistente de QA testando sistemas web e aplicativos para garantir que tudo funcione bem antes de chegar aos usuários.</p>
             <p>No dia a dia, monto listas de testes, encontro e registro erros com clareza e acompanho as correções junto com a equipe.</p>
-            <p>Também continuo estudando Python, Java, desenvolvimento web e Git para crescer cada vez mais na área de tecnologia.</p>
+            <p>Também continuo estudando Python, Selenium, bancos de dados SQL, Java, desenvolvimento web e Git para crescer cada vez mais na área de tecnologia.</p>
         </div>
     </section>
 
     <section class="section" id="tecnologias" aria-labelledby="titulo-tecnologias">
         <h2 id="titulo-tecnologias">Tecnologias</h2>
         <ul class="techs" role="list">
+            <li>
+                <img src="./img/selenium-logo.png" alt="" width="22" height="22" loading="lazy">
+                Selenium
+            </li>
+            <li>SQL</li>
             <li>
                 <img src="./img/html-logo.png" alt="" width="22" height="22" loading="lazy">
                 HTML5
@@ -103,16 +111,40 @@
         </ul>
     </section>
 
+    <section class="section" id="projetos" aria-labelledby="titulo-projetos">
+        <h2 id="titulo-projetos">Estudos e projetos</h2>
+        <ul class="github-repos" role="list">
+            <li>
+                <a class="github-repo" href="https://github.com/kallianaa/projeto-python" target="_blank" rel="noopener noreferrer">
+                    <strong>projeto-python</strong>
+                    <span class="github-repo-desc">Exercícios e aulas do meu estudo de Python.</span>
+                    <span class="github-repo-lang">Python</span>
+                    <span class="sr-only">(abre em nova aba)</span>
+                </a>
+            </li>
+            <li>
+                <a class="github-repo" href="https://github.com/kallianaa/gestao-custos" target="_blank" rel="noopener noreferrer">
+                    <strong>gestao-custos</strong>
+                    <span class="github-repo-desc">Prática de Spring Boot com o tema de gestão de custos.</span>
+                    <span class="github-repo-lang">Java</span>
+                    <span class="sr-only">(abre em nova aba)</span>
+                </a>
+            </li>
+        </ul>
+    </section>
+
     <section class="section" id="github" aria-labelledby="titulo-github">
         <div>
             <h2 id="titulo-github">Atividade no GitHub</h2>
             <a class="button" href="https://github.com/kallianaa?tab=repositories"
                target="_blank" rel="noopener noreferrer">
-                Ver todos os repositórios
+                Ver todos os repositórios <span class="sr-only">(abre em nova aba)</span>
             </a>
         </div>
 
-        <div class="github-pacman">
+        <button type="button" class="button pacman-toggle" id="alternar-pacman" aria-controls="pacman" aria-expanded="true">Ocultar animação</button>
+
+        <div class="github-pacman" id="pacman">
             <img
                     src="https://cdn.jsdelivr.net/gh/kallianaa/kallianaa@output/pacman-contribution-graph-dark.svg"
                     alt="Gráfico de contribuições no GitHub em estilo Pac-Man"
@@ -128,8 +160,8 @@
     <section class="contact" id="contato" aria-labelledby="titulo-contato">
         <h2 id="titulo-contato">Vamos conversar?</h2>
         <div class="actions">
-            <a class="button" href="https://www.linkedin.com/in/kalliana-glaeser/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a class="button" href="https://github.com/kallianaa" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="button" href="https://www.linkedin.com/in/kalliana-glaeser/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr-only">(abre em nova aba)</span></a>
+            <a class="button" href="https://github.com/kallianaa" target="_blank" rel="noopener noreferrer">GitHub <span class="sr-only">(abre em nova aba)</span></a>
             <a class="button" href="mailto:kalliana.glaeser@gmail.com">Enviar e-mail</a>
             <button type="button" class="button" id="copiar-email">Copiar e-mail</button>
         </div>
