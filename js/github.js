@@ -109,6 +109,11 @@ async function carregarRepositorios() {
                 link.append(rodape);
             }
 
+            const aviso = document.createElement('span');
+            aviso.className = 'sr-only';
+            aviso.textContent = '(abre em nova aba)';
+            link.append(aviso);
+
             item.append(link);
             return item;
         });

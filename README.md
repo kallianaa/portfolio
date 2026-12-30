@@ -8,8 +8,11 @@ Criei este portfólio para apresentar minha trajetória, compartilhar as tecnolo
 
 - Uma apresentação do meu perfil profissional e dos meus estudos.
 - Uma seção com as tecnologias que fazem parte do meu aprendizado.
+- Uma seleção de estudos e projetos.
 - Os três repositórios públicos do meu GitHub com envios mais recentes, com a data do último `push` e um link para cada projeto.
-- Links para contato por LinkedIn e e-mail.
+- Links para contato por LinkedIn, GitHub e e-mail.
+
+O site publicado está em <https://kalliana.vercel.app/>.
 
 ## Tecnologias do projeto
 
@@ -32,15 +35,13 @@ Abra o arquivo `index.html` no navegador. A seção de atividade no GitHub preci
 .
 ├── index.html
 ├── css/
-│   └── interface.css
+│   └── style.css
 ├── img/
-│   └── techs/
 ├── js/
-│   └── github.js
+│   ├── github.js
+│   └── main.js
 └── README.md
 ```
-
-A pasta `css/` também contém os estilos base, do cabeçalho, do conteúdo, do rodapé e os ajustes para telas menores.
 
 ## Contato
 

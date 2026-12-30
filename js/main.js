@@ -8,21 +8,24 @@ for (const image of document.querySelectorAll('.portrait img, .techs img')) {
     }
 }
 
-// Esconde a caixa do Pac-Man se a imagem do GitHub falhar ao carregar
-// const pacmanImg = document.querySelector('.github-pacman img');
-// if (pacmanImg) {
-//     const esconderPacman = () => {
-//         const caixa = pacmanImg.closest('.github-pacman');
-//         if (caixa) {
-//             caixa.hidden = true;
-//         }
-//     };
-//
-//     pacmanImg.addEventListener('error', esconderPacman);
-//     if (pacmanImg.complete && pacmanImg.naturalWidth === 0) {
-//         esconderPacman();
-//     }
-// }
+// Permite ocultar a animação do Pac-Man
+const botaoPacman = document.getElementById('alternar-pacman');
+const caixaPacman = document.getElementById('pacman');
+
+if (botaoPacman && caixaPacman) {
+    const mostrarPacman = (mostrar) => {
+        caixaPacman.hidden = !mostrar;
+        botaoPacman.setAttribute('aria-expanded', String(mostrar));
+        botaoPacman.textContent = mostrar ? 'Ocultar animação' : 'Mostrar animação';
+    };
+
+    botaoPacman.addEventListener('click', () => mostrarPacman(caixaPacman.hidden));
+
+    // Quem pede menos movimento no sistema começa com a animação oculta
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        mostrarPacman(false);
+    }
+}
 
 // Atualiza o ano no rodapé automaticamente
 const anoAtual = document.getElementById('ano-atual');
